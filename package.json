@@ -1,5 +1,6 @@
 {
   "name": "task-master",
+  "homepage": "https://osman-matar.github.io/task-master",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,6 +10,7 @@
     "lint": "eslint .",
     "format": "prettier --write \"src/**/*.{js,jsx,css,html}\"",
     "preview": "vite preview",
+    "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
