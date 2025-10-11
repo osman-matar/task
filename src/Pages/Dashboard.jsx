@@ -21,7 +21,6 @@ export default function Dashboard() {
 
   const [taskName, setTaskName] = useState('');
   const [description, setDescription] = useState('');
-  const [assignee, setAssignee] = useState('');
   const [priority, setPriority] = useState('');
   const [dueDate, setDueDate] = useState('');
 
