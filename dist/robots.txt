@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /login
+Allow: /dashboard
+Allow: /register
+Allow: /mytasks
+Allow: /
